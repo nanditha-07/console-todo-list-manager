@@ -133,11 +133,10 @@ During development, I encountered and resolved several practical programming cha
 
 ---
 
-## 👩‍💻 Author
+## 🤝 Contributors
 
-**Nanditha**
-
-First-Year B.Tech Computer Science Engineering Student
+- **Nanditha** – Project Design, Development, File Handling & Documentation
+- **Shreyas** – Testing, Feature Suggestions & Development
 
 ---
 ⭐ If you found this project interesting, feel free to star the repository!
